@@ -1,5 +1,5 @@
 <!-- ──────────────────────────────────────────────── -->
-<!--          M4YH3M | Deep-Tech Innovator README     -->
+<!--          M4YH3M/AUGUSTUS H. | Deep-Tech Innovator README     -->
 <!-- ──────────────────────────────────────────────── -->
 
 ![Banner](./MAYHEM-BANNER-v5.png)
