@@ -2,7 +2,7 @@
 <!--          M4YH3M/AUGUSTUS H. | Deep-Tech Innovator README     -->
 <!-- ──────────────────────────────────────────────── -->
 
-![Banner](./MAYHEM-BANNER-v5.png)
+![Banner](./header.png)
 
 <h3 align="center">🤖 Robotics | Embedded Systems | Hardware | Product Development</h3>
 
@@ -103,9 +103,9 @@ Accessibility platform designed to improve communication for deaf users through 
 
 ##  *Connect*
 <p align="center">
-  <a href="https://github.com/M4YH3M-DEV"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://github.com/BYAUGUSTUS"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/hitenbalara"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:hb.singh.choudhary@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
-![Banner](./MAYHEM-ENDING-BANNER.png)
+<!-- ![Banner](./MAYHEM-ENDING-BANNER.png)  -->
