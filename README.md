@@ -89,12 +89,12 @@ Accessibility platform designed to improve communication for deaf users through 
   <table>
     <tr>
       <td width="50%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=M4YH3M-DEV&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+        <img src="https://github-readme-stats.vercel.app/api?username=BYAUGUSTUS&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
         <br><br>
-        <img src="https://streak-stats.demolab.com?user=M4YH3M-DEV&theme=tokyonight&hide_border=true" />
+        <img src="https://streak-stats.demolab.com?user=BYAUGUSTUS&theme=tokyonight&hide_border=true" />
       </td>
       <td width="50%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M4YH3M-DEV&layout=compact&theme=tokyonight&hide_border=true" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BYAUGUSTUS&layout=compact&theme=tokyonight&hide_border=true" />
       </td>
     </tr>
   </table>
