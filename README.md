@@ -62,7 +62,7 @@ Accessibility platform designed to improve communication for deaf users through 
 
 ```text
 ╔══════════════════════════════════════════════════════════════╗
-║                 M4YH3M LABS : INVENTORY                      ║
+║                 BY AUGUSTUS : INVENTORY                      ║
 ╠══════════════════════════════════════════════════════════════╣
 ║                                                              ║
 ║   [ SYSTEMS ]                    [ HARDWARE ]                ║
