@@ -91,7 +91,7 @@ Accessibility platform designed to improve communication for deaf users through 
       <td width="50%" align="center">
         <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BYAUGUSTUS&theme=tokyonight" width="100%" />
         <br><br>
-        <img src="https://streak-stats.demolab.com?user=BYAUGUSTUS&theme=tokyonight&hide_border=true" width="100%" />
+  <!--      <img src="https://streak-stats.demolab.com?user=BYAUGUSTUS&theme=tokyonight&hide_border=true" width="100%" />  -->
       </td>
       <td width="50%" align="center">
         <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BYAUGUSTUS&theme=tokyonight" width="100%" />
