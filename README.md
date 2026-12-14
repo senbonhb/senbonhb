@@ -1,111 +1,66 @@
-<!-- ──────────────────────────────────────────────── -->
-<!--          M4YH3M/AUGUSTUS H. | Deep-Tech Innovator README     -->
-<!-- ──────────────────────────────────────────────── -->
-
-![Banner](./header.png)
-
-<h3 align="center">🤖 Robotics | Embedded Systems | Hardware | Product Development</h3>
-
 <p align="center">
-  <a href="#"><img src="https://komarev.com/ghpvc/?username=M4YH3M-DEV&label=Profile%20Views&color=blueviolet&style=flat" /></a>
+  <a href="https://www.senbonhb.com/">
+    <img src="./hero-senbon.svg" alt="SENBON" width="100%" />
+  </a>
 </p>
 
----
-
-## *About*
-
-> I build systems that combine hardware, software, and design into working prototypes.
-> This GitHub serves as a project lab where I document experiments, development logs, prototypes, and engineering projects from embedded systems and robotics to accessibility-focused technology.
-
-## *Current Projects*
-
-### 🚧 [RIO](https://github.com/M4YH3M-DEV/RIO)
-
-```text
-██████░░░░░░░░░░░░░░ 30%
-STATUS: ACTIVE DEVELOPMENT
-
-Open-Source AI physical assistant that remembers, finds, retrieves, and organizes your things.
-```
-
-
-### 🚧 [SONO AI](https://github.com/M4YH3M-DEV/SONO-AI)
-
-```text
-████████████████████ 100%
-STATUS: V1 COMPLETED
-
-Accessibility platform designed to improve communication for deaf users through real-time interaction technologies.
-```
-
-## *Project Archive*
-
-| ID | Project | Domain | Description | Status |
-|:-----|:-----------|:---------|:---------------|:-----------|
-| 001 | **[VC ROBOTIC ARM](https://github.com/M4YH3M-DEV/6-DOF-Voice-Controlled-Robotic-Arm)** | Embedded Systems | An AI-powered, voice-controlled 6-DOF robotic arm built on Raspberry Pi 5. | ✅ |
-| 002 | **[SIGNIFY AI](https://github.com/M4YH3M-DEV/SignifyAI)** |  Accessibility | Real-time Speech ↔ Sign communication bridge for accessibility. | ✅ |
-| 003 | **[PHOENIX DECK](https://github.com/M4YH3M-DEV/PhoenixDeck)** | Embedded Systems | Portable cyberdeck for on-field programming, RF, IoT, and robotics testing. | ⏸️ |
-| 004 | **[L1N16R-V3](https://github.com/M4YH3M-DEV/L1N16R-V3)** | Competition Bot | Firmware for a high-speed maze-solving line follower using Teensy 4.1 | ✅ |
-| 005 | **[CRISIS COMPASS](https://github.com/M4YH3M-DEV/CrisisCompass)** | Disaster Response | AI-Powered Disaster Response Coordination System | ✅ |
-| 006 | **[COSMIC EXPLORER](https://github.com/M4YH3M-DEV/COSMIC-EXPLORER)** | Web Dashboard | Real-Time Space Mission Dashboard | ✅ |
-| 007 | **[PROJECT ASTRA](https://github.com/M4YH3M-DEV/Project-ASTRA)** | Robotics Embedded | Autonomous Smart Tech Robotic Assistant | ⏸️ |
-| 008 | **[RESCUE RELAY](https://github.com/M4YH3M-DEV/RescueRelay)** | Disaster Response | Facilitate rapid coordination and efficient response during emergencies. | ✅ |
-
-> COMPLETED PROJECTS : 8
-
-> LAST UPDATED       : 2025
-
-
-## *Technical Inventory*
-
-<div align="center">
-
-```text
-╔══════════════════════════════════════════════════════════════╗
-║                 BY AUGUSTUS : INVENTORY                      ║
-╠══════════════════════════════════════════════════════════════╣
-║                                                              ║
-║   [ SYSTEMS ]                    [ HARDWARE ]                ║
-║   ───────────                    ───────────                 ║
-║   • Embedded Systems             • ESP32                     ║
-║   • Robotics                     • Raspberry Pi              ║
-║   • Human-Machine HMI            • NVIDIA Jetson             ║
-║   • Accessibility Tech           • LiDAR & Sensors           ║
-║                                                              ║
-║   [ DESIGN ]                     [ INFRASTRUCTURE ]          ║
-║   ────────                       ────────────────            ║
-║   • Fusion 360                   • Linux                     ║
-║   • Blender                      • Docker                    ║
-║   • KiCad                        • Networking                ║
-║   • EasyEDA                      • Automation                ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
-```
-</div>
-
-##  *GitHub Stats*
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%" align="center">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BYAUGUSTUS&theme=tokyonight" width="100%" />
-        <br><br>
-        <img src="https://streak-stats.demolab.com?user=BYAUGUSTUS&theme=tokyonight&hide_border=true" width="100%" />
-      </td>
-      <td width="50%" align="center">
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BYAUGUSTUS&theme=tokyonight" width="100%" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-
-##  *Connect*
 <p align="center">
-  <a href="https://github.com/BYAUGUSTUS"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/hitenbalara"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:hb.singh.choudhary@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=E88D9E&center=true&vCenter=true&width=700&lines=%3E+I+build+machines+that+bridge+code+and+physical+reality;%3E+Robotics+%7C+Physical+AI+%7C+Systems+Architecture" alt="Tagline" />
 </p>
 
-<!-- ![Banner](./MAYHEM-ENDING-BANNER.png)  -->
+<p align="center">
+  <img src="./bankai-divider.svg" alt="divider" width="100%" />
+</p>
+
+<h3 align="center">About Me</h3>
+
+<img align="right" src="./rukia-cutout.png" alt="Rukia" width="385" />
+
+**Senbon** a Mechatronics &amp; Systems Architect focused on robotics, Physical AI, and minimalist software design.
+
+I build systems that bridge code and physical reality, treating schematics like sketchbooks and stripping away everything unnecessary.
+
+Currently leading **DevSora™** and shipping open-source tools and web platforms at [senbonhb.com](https://www.senbonhb.com/).
+
+<p align="left">
+  <img src="https://count.getloli.com/@senbonhb?name=senbonhb&theme=moebooru&padding=5&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" width="420" alt="Visitor Counter" />
+  <br />
+  <img src="https://github-readme-stats.vercel.app/api?username=senbonhb&show_icons=true&bg_color=00000000&border_color=E88D9E&border_radius=10&title_color=E88D9E&icon_color=E88D9E&text_color=9A948E&ring_color=E88D9E" width="420" alt="GitHub Stats" />
+  <br />
+  <img src="https://streak-stats.demolab.com/?user=senbonhb&background=00000000&border=E88D9E&border_radius=10&stroke=E88D9E&ring=E88D9E&fire=E88D9E&currStreakNum=E88D9E&sideNums=E88D9E&currStreakLabel=9A948E&sideLabels=9A948E&dates=7A746E" width="420" alt="GitHub Streak" />
+</p>
+
+<br clear="both" />
+
+<p align="center">
+  <img src="./bankai-divider.svg" alt="divider" width="100%" />
+</p>
+
+<h3 align="center">Connect</h3>
+
+<p align="center">
+  <a href="https://www.senbonhb.com/">
+    <img src="https://img.shields.io/badge/senbonhb.com-181717?style=for-the-badge&logo=vercel&logoColor=F4EFE6" alt="Website" />
+  </a>
+  <a href="https://instagram.com/monolith.hbs">
+    <img src="https://img.shields.io/badge/@monolith.hbs-E88D9E?style=for-the-badge&logo=instagram&logoColor=181717" alt="Instagram" />
+  </a>
+  <a href="https://www.linkedin.com/in/hitenbalara">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:hb.singh.choudhary@gmail.com">
+    <img src="https://img.shields.io/badge/Email-B83A3A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="./techstack-senbon.svg" alt="Tech Stack" width="100%" />
+</p>
+
+<br />
+
+<p align="center">
+  <a href="https://www.senbonhb.com/">
+    <img src="./footer-senbon.svg" alt="SENBON.HB" width="100%" />
+  </a>
+</p>

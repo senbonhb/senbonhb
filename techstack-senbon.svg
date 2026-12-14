@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="100%" height="100%">
+  <defs>
+    
+    <clipPath id="cardClip">
+      <rect x="4" y="4" width="1272" height="332" rx="16" />
+    </clipPath>
+
+    
+    <filter id="outerPinkGlow" x="-50%" y="-150%" width="200%" height="400%">
+      <feGaussianBlur stdDeviation="24" />
+    </filter>
+    <filter id="innerPinkGlow" x="-50%" y="-150%" width="200%" height="400%">
+      <feGaussianBlur stdDeviation="7" />
+    </filter>
+
+    
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E88D9E" stop-opacity="0" />
+      <stop offset="30%" stop-color="#E88D9E" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#FAD2DA" stop-opacity="1" />
+      <stop offset="70%" stop-color="#E88D9E" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#E88D9E" stop-opacity="0" />
+    </linearGradient>
+
+    <style>
+      .section-head {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 3.5px;
+        fill: #8E8A94;
+      }
+      .kanji-corner {
+        font-family: 'Noto Serif JP', YuMincho, serif;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        fill: #E88D9E;
+        opacity: 0.75;
+      }
+      .cat-pink {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 2.2px;
+        fill: #E88D9E;
+      }
+      .cat-blue {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 2.2px;
+        fill: #6C9BFF;
+      }
+      .pill-bg {
+        fill: #16151B;
+        fill-opacity: 0.92;
+        stroke: #2D2A36;
+        stroke-width: 1.2;
+      }
+      .pill-text {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        fill: #F4EFE6;
+      }
+
+      @keyframes sweepRight {
+        0%   { transform: translateX(-320px); }
+        100% { transform: translateX(1600px); }
+      }
+
+      .bottom-light-sweep {
+        animation: sweepRight 5.5s linear infinite;
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="4" y="4" width="1272" height="332" rx="16" fill="#0E0D12" />
+
+  
+  <g clip-path="url(#cardClip)">
+    
+    <rect x="4" y="333" width="1272" height="3" fill="#E88D9E" opacity="0.22" />
+
+    
+    <g class="bottom-light-sweep">
+      
+      <ellipse cx="0" cy="332" rx="230" ry="26" fill="#E88D9E" opacity="0.55" filter="url(#outerPinkGlow)" />
+      
+      <ellipse cx="0" cy="334" rx="115" ry="8" fill="#FAD2DA" opacity="0.9" filter="url(#innerPinkGlow)" />
+      
+      <rect x="-170" y="332.5" width="340" height="3.5" rx="1.75" fill="url(#beamGrad)" />
+    </g>
+  </g>
+
+  
+  <rect x="4" y="4" width="1272" height="332" rx="16" fill="none" stroke="#E88D9E" stroke-opacity="0.45" stroke-width="1.4" />
+
+  
+  <text x="44" y="46" class="section-head">TECH STACK</text>
+  <text x="1236" y="46" text-anchor="end" class="kanji-corner">千本桜</text>
+
+  
+  <text x="44" y="99" class="cat-pink">EMBEDDED &amp; SYSTEMS</text>
+
+  <g transform="translate(275, 76)">
+    <rect width="116" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#C0483E" />
+    <text x="31" y="23" class="pill-text">STM32H7</text>
+  </g>
+  <g transform="translate(403, 76)">
+    <rect width="134" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#4A7C96" />
+    <text x="31" y="23" class="pill-text">Teensy 4.1</text>
+  </g>
+  <g transform="translate(549, 76)">
+    <rect width="96" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#C85A32" />
+    <text x="31" y="23" class="pill-text">ESP32</text>
+  </g>
+  <g transform="translate(657, 76)">
+    <rect width="162" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#ECEAE2" />
+    <text x="31" y="23" class="pill-text">Raspberry Pi 5</text>
+  </g>
+  <g transform="translate(831, 76)">
+    <rect width="158" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#2E5BFF" />
+    <text x="31" y="23" class="pill-text">NVIDIA Jetson</text>
+  </g>
+
+  
+  <text x="44" y="157" class="cat-blue">CONTROL &amp; SENSING</text>
+
+  <g transform="translate(275, 134)">
+    <rect width="166" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#D4943A" />
+    <text x="31" y="23" class="pill-text">QTR &amp; Encoders</text>
+  </g>
+  <g transform="translate(453, 134)">
+    <rect width="172" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#C3B1E1" />
+    <text x="31" y="23" class="pill-text">LiDAR &amp; Sensors</text>
+  </g>
+  <g transform="translate(637, 134)">
+    <rect width="138" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#787580" />
+    <text x="31" y="23" class="pill-text">ADRC &amp; PID</text>
+  </g>
+  <g transform="translate(787, 134)">
+    <rect width="190" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#469646" />
+    <text x="31" y="23" class="pill-text">HMI &amp; Access Tech</text>
+  </g>
+
+  
+  <text x="44" y="215" class="cat-pink">CAD &amp; HARDWARE EDA</text>
+
+  <g transform="translate(275, 192)">
+    <rect width="136" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#ECEAE2" />
+    <text x="31" y="23" class="pill-text">Fusion 360</text>
+  </g>
+  <g transform="translate(423, 192)">
+    <rect width="98" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#D4943A" />
+    <text x="31" y="23" class="pill-text">KiCad</text>
+  </g>
+  <g transform="translate(533, 192)">
+    <rect width="116" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#4A7C96" />
+    <text x="31" y="23" class="pill-text">EasyEDA</text>
+  </g>
+  <g transform="translate(661, 192)">
+    <rect width="112" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#C85A32" />
+    <text x="31" y="23" class="pill-text">Blender</text>
+  </g>
+
+  
+  <text x="44" y="273" class="cat-blue">AI, CODE &amp; INFRA</text>
+
+  <g transform="translate(275, 250)">
+    <rect width="106" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#ECEAE2" />
+    <text x="31" y="23" class="pill-text">Python</text>
+  </g>
+  <g transform="translate(393, 250)">
+    <rect width="84" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#D4E157" />
+    <text x="31" y="23" class="pill-text">C++</text>
+  </g>
+  <g transform="translate(489, 250)">
+    <rect width="148" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#C3B1E1" />
+    <text x="31" y="23" class="pill-text">YOLOv8 &amp; CV</text>
+  </g>
+  <g transform="translate(649, 250)">
+    <rect width="134" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#2E5BFF" />
+    <text x="31" y="23" class="pill-text">TypeScript</text>
+  </g>
+  <g transform="translate(795, 250)">
+    <rect width="138" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#C0483E" />
+    <text x="31" y="23" class="pill-text">Java &amp; DSP</text>
+  </g>
+  <g transform="translate(945, 250)">
+    <rect width="94" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#787580" />
+    <text x="31" y="23" class="pill-text">Linux</text>
+  </g>
+  <g transform="translate(1051, 250)">
+    <rect width="152" height="36" rx="8" class="pill-bg" />
+    <circle cx="17" cy="18" r="4.5" fill="#469646" />
+    <text x="31" y="23" class="pill-text">Docker &amp; Net</text>
+  </g>
+</svg>
