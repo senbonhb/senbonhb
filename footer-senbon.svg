@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 190" width="100%" height="100%">
+  <defs>
+    <pattern id="footerGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E2DAD0" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="1280" height="190" rx="10" fill="#F4EFE6" />
+  <rect width="1280" height="190" rx="10" fill="url(#footerGrid)" />
+  <rect x="12" y="12" width="1256" height="166" rx="6" fill="none" stroke="#181717" stroke-width="1.4" />
+
+  
+  <text x="56" y="64" style="font-family: Georgia, &#39;Times New Roman&#39;, serif; font-style: italic; font-size: 19px; fill: #181717;">
+    “Steel remembers every line of code.
+  </text>
+  <text x="56" y="94" style="font-family: Georgia, &#39;Times New Roman&#39;, serif; font-style: italic; font-size: 19px; fill: #181717;">
+    A thousand petals scatter into motion—
+  </text>
+  <text x="56" y="124" style="font-family: Georgia, &#39;Times New Roman&#39;, serif; font-style: italic; font-size: 19px; fill: #181717;">
+    yet the blade remains one.”
+  </text>
+  <text x="56" y="154" style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; letter-spacing: 2px; fill: #5A544E;">
+    — SENBONZAKURA
+  </text>
+
+  
+  <path d="M 880,45 C 885,46 888,51 885,57 C 883,60 880,62 880,62 C 880,62 877,60 875,57 C 872,51 875,46 880,45 Z" fill="#E88D9E" stroke="#181717" stroke-width="0.8" transform="rotate(24 880 53)" />
+  <path d="M 935,125 C 939,126 942,130 939,135 C 937,138 935,139 935,139 C 935,139 933,138 931,135 C 928,130 931,126 935,125 Z" fill="#F3B3C0" stroke="#181717" stroke-width="0.8" transform="rotate(-32 935 132)" />
+  <path d="M 975,68 C 979,69 981,73 979,77 C 977,80 975,81 975,81 C 975,81 973,80 971,77 C 969,73 971,69 975,68 Z" fill="#E88D9E" stroke="#181717" stroke-width="0.8" transform="rotate(48 975 74)" />
+
+  
+  <text x="1152" y="86" text-anchor="end" style="font-family: &#39;Playfair Display&#39;, Georgia, serif; font-weight: 900; font-size: 28px; letter-spacing: 2px; fill: #181717;">
+    SENBON.HB
+  </text>
+  <text x="1152" y="112" text-anchor="end" style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; fill: #B83A3A;">
+    senbonhb.com
+  </text>
+
+  <g transform="translate(1172, 62)">
+    <rect x="0" y="0" width="54" height="54" rx="4" fill="#F4EFE6" stroke="#B83A3A" stroke-width="2.2" />
+    <text x="27" y="24" text-anchor="middle" style="font-family: &#39;Noto Serif JP&#39;, YuMincho, serif; font-weight: 700; font-size: 17px; fill: #B83A3A;">千本</text>
+    <text x="27" y="45" text-anchor="middle" style="font-family: &#39;Noto Serif JP&#39;, YuMincho, serif; font-weight: 700; font-size: 17px; fill: #B83A3A;">桜印</text>
+  </g>
+</svg>
