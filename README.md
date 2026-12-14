@@ -12,7 +12,7 @@
 
 <img align="right" src="./rukia-cutout.png" alt="Rukia" width="44%" />
 
-**Senbon** a Mechatronics &amp; Systems Architect focused on robotics, Physical AI, and minimalist software design.
+**Senbon**, a Mechatronics &amp; Systems Architect focused on robotics, Physical AI, and minimalist software design.
 
 I build systems that bridge code and physical reality, treating schematics like sketchbooks and stripping away everything unnecessary.
 
