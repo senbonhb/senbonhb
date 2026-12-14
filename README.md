@@ -19,7 +19,7 @@ I build systems that bridge code and physical reality, treating schematics like 
 Currently leading **DevSora™** and shipping open-source tools and web platforms at [senbonhb.com](https://www.senbonhb.com/).
 
 <p align="left">
-  <img src="https://count.getloli.com/@senbonhb?name=senbonhb&theme=moebooru&padding=5&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" width="420" alt="Visitor Counter" />
+  <img src="https://anime-counter.lulushu.workers.dev/@senbonhb?theme=bleach&length=5" width="420" alt="Visitor Counter" />
   <br />
   <img src="https://github-readme-stats.vercel.app/api?username=senbonhb&show_icons=true&bg_color=00000000&border_color=E88D9E&border_radius=10&title_color=E88D9E&icon_color=E88D9E&text_color=9A948E&ring_color=E88D9E" width="420" alt="GitHub Stats" />
   <br />
@@ -52,6 +52,8 @@ Currently leading **DevSora™** and shipping open-source tools and web platform
 <p align="center">
   <img src="./techstack-senbon.svg" alt="Tech Stack" width="100%" />
 </p>
+
+<br />
 
 
 <p align="center">
