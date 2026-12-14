@@ -8,10 +8,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=E88D9E&center=true&vCenter=true&width=700&lines=%3E+I+build+machines+that+bridge+code+and+physical+reality;%3E+Robotics+%7C+Physical+AI+%7C+Systems+Architecture" alt="Tagline" />
 </p>
 
-<p align="center">
-  <img src="./bankai-divider.svg" alt="divider" width="100%" />
-</p>
-
 <h3 align="center">About Me</h3>
 
 <img align="right" src="./rukia-cutout.png" alt="Rukia" width="385" />
@@ -40,16 +36,16 @@ Currently leading **DevSora™** and shipping open-source tools and web platform
 
 <p align="center">
   <a href="https://www.senbonhb.com/">
-    <img src="https://img.shields.io/badge/senbonhb.com-181717?style=for-the-badge&logo=vercel&logoColor=F4EFE6" alt="Website" />
+    <img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logoColor=F4EFE6" alt="Portfolio" />
   </a>
   <a href="https://instagram.com/monolith.hbs">
-    <img src="https://img.shields.io/badge/@monolith.hbs-E88D9E?style=for-the-badge&logo=instagram&logoColor=181717" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-E88D9E?style=for-the-badge&logoColor=181717" alt="Instagram" />
   </a>
   <a href="https://www.linkedin.com/in/hitenbalara">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:hb.singh.choudhary@gmail.com">
-    <img src="https://img.shields.io/badge/Email-B83A3A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-B83A3A?style=for-the-badge&logoColor=white" alt="Email" />
   </a>
 </p>
 
