@@ -19,11 +19,11 @@ I build systems that bridge code and physical reality, treating schematics like 
 Currently leading **DevSora™** and shipping open-source tools and web platforms at [senbonhb.com](https://www.senbonhb.com/).
 
 <p align="left">
-  <img src="https://anime-counter.lulushu.workers.dev/@senbonhb?theme=bleach&length=5" width="46%" alt="Visitor Counter" />
+  <img src="https://anime-counter.lulushu.workers.dev/@senbonhb?theme=bleach&length=5" width="45%" alt="Visitor Counter" />
   <br />
-  <img src="https://github-readme-stats.vercel.app/api?username=senbonhb&show_icons=true&card_width=450&bg_color=00000000&border_color=E88D9E&border_radius=10&title_color=E88D9E&icon_color=E88D9E&text_color=9A948E&ring_color=E88D9E" width="46%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=senbonhb&show_icons=true&card_width=450&bg_color=00000000&border_color=E88D9E&border_radius=10&title_color=E88D9E&icon_color=E88D9E&text_color=9A948E&ring_color=E88D9E" width="45%" alt="GitHub Stats" />
   <br />
-  <img src="https://streak-stats.demolab.com/?user=senbonhb&background=00000000&border=E88D9E&border_radius=10&stroke=E88D9E&ring=E88D9E&fire=E88D9E&currStreakNum=E88D9E&sideNums=E88D9E&currStreakLabel=9A948E&sideLabels=9A948E&dates=7A746E" width="46%" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=senbonhb&background=00000000&border=E88D9E&border_radius=10&stroke=E88D9E&ring=E88D9E&fire=E88D9E&currStreakNum=E88D9E&sideNums=E88D9E&currStreakLabel=9A948E&sideLabels=9A948E&dates=7A746E" width="45%" alt="GitHub Streak" />
 </p>
 
 <br clear="both" />
