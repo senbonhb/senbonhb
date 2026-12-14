@@ -53,6 +53,11 @@ Currently leading **DevSora™** and shipping open-source tools and web platform
   <img src="./techstack-senbon.svg" alt="Tech Stack" width="100%" />
 </p>
 
+
+<p align="center">
+  <img src="https://sakura-garden.vercel.app/api/svg?username=senbonhb&theme=auto&animate=true&levels=true&labels=false" width="100%" alt="Sakura Commit Grid" />
+</p>
+
 <br />
 
 <p align="center">
