@@ -57,7 +57,6 @@ Currently leading **DevSora™** and shipping open-source tools and web platform
 
 
 <p align="center">
-  <img src="https://sakura-garden.vercel.app/api/svg?username=senbonhb&theme=auto&animate=true&levels=true&labels=false" width="100%" alt="Sakura Commit Grid" />
   <a href="https://gitcolors.vercel.app" target="_blank" rel="noopener">
   <picture>
     <img src="https://gitcolors.vercel.app/api/svg?username=senbonhb&color=f4a755&theme=auto&mode=levels&preset=none&animate=true&emptyColor=neutral" width="846" height="132" style="height:auto" />
