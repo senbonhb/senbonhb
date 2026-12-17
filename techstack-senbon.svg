@@ -6,20 +6,20 @@
     </clipPath>
 
     
-    <filter id="outerPinkGlow" x="-50%" y="-150%" width="200%" height="400%">
+    <filter id="outerGlow" x="-50%" y="-150%" width="200%" height="400%">
       <feGaussianBlur stdDeviation="24" />
     </filter>
-    <filter id="innerPinkGlow" x="-50%" y="-150%" width="200%" height="400%">
+    <filter id="innerGlow" x="-50%" y="-150%" width="200%" height="400%">
       <feGaussianBlur stdDeviation="7" />
     </filter>
 
     
     <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E88D9E" stop-opacity="0" />
-      <stop offset="30%" stop-color="#E88D9E" stop-opacity="0.85" />
-      <stop offset="50%" stop-color="#FAD2DA" stop-opacity="1" />
-      <stop offset="70%" stop-color="#E88D9E" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#E88D9E" stop-opacity="0" />
+      <stop offset="0%" stop-color="#F4A755" stop-opacity="0" />
+      <stop offset="30%" stop-color="#F4A755" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#F4BD73" stop-opacity="1" />
+      <stop offset="70%" stop-color="#F4A755" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#F4A755" stop-opacity="0" />
     </linearGradient>
 
     <style>
@@ -35,15 +35,15 @@
         font-size: 13px;
         font-weight: 700;
         letter-spacing: 2px;
-        fill: #E88D9E;
+        fill: #F4A755;
         opacity: 0.75;
       }
-      .cat-pink {
+      .cat-orange {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
         font-size: 12px;
         font-weight: 700;
         letter-spacing: 2.2px;
-        fill: #E88D9E;
+        fill: #F4A755;
       }
       .cat-blue {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -82,28 +82,28 @@
   
   <g clip-path="url(#cardClip)">
     
-    <rect x="4" y="333" width="1272" height="3" fill="#E88D9E" opacity="0.22" />
+    <rect x="4" y="333" width="1272" height="3" fill="#F4A755" opacity="0.22" />
 
     
     <g class="bottom-light-sweep">
       
-      <ellipse cx="0" cy="332" rx="230" ry="26" fill="#E88D9E" opacity="0.55" filter="url(#outerPinkGlow)" />
+      <ellipse cx="0" cy="332" rx="230" ry="26" fill="#F4A755" opacity="0.55" filter="url(#outerGlow)" />
       
-      <ellipse cx="0" cy="334" rx="115" ry="8" fill="#FAD2DA" opacity="0.9" filter="url(#innerPinkGlow)" />
+      <ellipse cx="0" cy="334" rx="115" ry="8" fill="#FFE5C5" opacity="0.9" filter="url(#innerGlow)" />
       
       <rect x="-170" y="332.5" width="340" height="3.5" rx="1.75" fill="url(#beamGrad)" />
     </g>
   </g>
 
   
-  <rect x="4" y="4" width="1272" height="332" rx="16" fill="none" stroke="#E88D9E" stroke-opacity="0.45" stroke-width="1.4" />
+  <rect x="4" y="4" width="1272" height="332" rx="16" fill="none" stroke="#F4A755" stroke-opacity="0.45" stroke-width="1.4" />
 
   
   <text x="44" y="46" class="section-head">TECH STACK</text>
   <text x="1236" y="46" text-anchor="end" class="kanji-corner">千本桜</text>
 
   
-  <text x="44" y="99" class="cat-pink">EMBEDDED &amp; SYSTEMS</text>
+  <text x="44" y="99" class="cat-orange">EMBEDDED &amp; SYSTEMS</text>
 
   <g transform="translate(275, 76)">
     <rect width="116" height="36" rx="8" class="pill-bg" />
@@ -156,7 +156,7 @@
   </g>
 
   
-  <text x="44" y="215" class="cat-pink">CAD &amp; HARDWARE EDA</text>
+  <text x="44" y="215" class="cat-orange">CAD &amp; HARDWARE EDA</text>
 
   <g transform="translate(275, 192)">
     <rect width="136" height="36" rx="8" class="pill-bg" />

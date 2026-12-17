@@ -25,9 +25,9 @@
   </text>
 
   
-  <path d="M 880,45 C 885,46 888,51 885,57 C 883,60 880,62 880,62 C 880,62 877,60 875,57 C 872,51 875,46 880,45 Z" fill="#E88D9E" stroke="#181717" stroke-width="0.8" transform="rotate(24 880 53)" />
-  <path d="M 935,125 C 939,126 942,130 939,135 C 937,138 935,139 935,139 C 935,139 933,138 931,135 C 928,130 931,126 935,125 Z" fill="#F3B3C0" stroke="#181717" stroke-width="0.8" transform="rotate(-32 935 132)" />
-  <path d="M 975,68 C 979,69 981,73 979,77 C 977,80 975,81 975,81 C 975,81 973,80 971,77 C 969,73 971,69 975,68 Z" fill="#E88D9E" stroke="#181717" stroke-width="0.8" transform="rotate(48 975 74)" />
+  <path d="M 880,45 C 885,46 888,51 885,57 C 883,60 880,62 880,62 C 880,62 877,60 875,57 C 872,51 875,46 880,45 Z" fill="#F4A755" stroke="#181717" stroke-width="0.8" transform="rotate(24 880 53)" />
+  <path d="M 935,125 C 939,126 942,130 939,135 C 937,138 935,139 935,139 C 935,139 933,138 931,135 C 928,130 931,126 935,125 Z" fill="#F4BD73" stroke="#181717" stroke-width="0.8" transform="rotate(-32 935 132)" />
+  <path d="M 975,68 C 979,69 981,73 979,77 C 977,80 975,81 975,81 C 975,81 973,80 971,77 C 969,73 971,69 975,68 Z" fill="#F4A755" stroke="#181717" stroke-width="0.8" transform="rotate(48 975 74)" />
 
   
   <text x="1152" y="86" text-anchor="end" style="font-family: &#39;Playfair Display&#39;, Georgia, serif; font-weight: 900; font-size: 28px; letter-spacing: 2px; fill: #181717;">

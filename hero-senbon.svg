@@ -15,11 +15,11 @@
 
     
     <g id="sakuraFlower">
-      <circle cx="0" cy="-7" r="6" fill="#FAD2DA" stroke="#181717" stroke-width="0.9" />
-      <circle cx="6.6" cy="-2.2" r="6" fill="#F3B3C0" stroke="#181717" stroke-width="0.9" />
-      <circle cx="4.1" cy="5.7" r="6" fill="#FAD2DA" stroke="#181717" stroke-width="0.9" />
-      <circle cx="-4.1" cy="5.7" r="6" fill="#F3B3C0" stroke="#181717" stroke-width="0.9" />
-      <circle cx="-6.6" cy="-2.2" r="6" fill="#FAD2DA" stroke="#181717" stroke-width="0.9" />
+      <circle cx="0" cy="-7" r="6" fill="#F4BD73" stroke="#181717" stroke-width="0.9" />
+      <circle cx="6.6" cy="-2.2" r="6" fill="#F4A755" stroke="#181717" stroke-width="0.9" />
+      <circle cx="4.1" cy="5.7" r="6" fill="#F4BD73" stroke="#181717" stroke-width="0.9" />
+      <circle cx="-4.1" cy="5.7" r="6" fill="#F4A755" stroke="#181717" stroke-width="0.9" />
+      <circle cx="-6.6" cy="-2.2" r="6" fill="#F4BD73" stroke="#181717" stroke-width="0.9" />
       <circle cx="0" cy="0" r="2.6" fill="#B83A3A" />
     </g>
 
@@ -115,7 +115,7 @@
     <path d="M 1165,205 C 1205,215 1240,225 1272,222" fill="none" stroke="#181717" stroke-width="4" stroke-linecap="round" />
 
     
-    <g fill="#E88D9E" stroke="#181717" stroke-width="1.4">
+    <g fill="#E69150" stroke="#181717" stroke-width="1.4">
       <circle cx="955" cy="128" r="46" />
       <circle cx="1015" cy="82" r="54" />
       <circle cx="1095" cy="64" r="58" />
@@ -131,7 +131,7 @@
     </g>
 
     
-    <g fill="#F3B3C0" stroke="#181717" stroke-width="1.2">
+    <g fill="#F4A755" stroke="#181717" stroke-width="1.2">
       <circle cx="932" cy="156" r="36" />
       <circle cx="995" cy="118" r="42" />
       <circle cx="1068" cy="96" r="46" />
@@ -145,7 +145,7 @@
     </g>
 
     
-    <g fill="#FAD2DA" stroke="#181717" stroke-width="1.1">
+    <g fill="#F4BD73" stroke="#181717" stroke-width="1.1">
       <circle cx="968" cy="102" r="28" />
       <circle cx="1042" cy="68" r="32" />
       <circle cx="1125" cy="66" r="34" />
@@ -208,14 +208,14 @@
   </g>
 
   
-  <use href="#petal" class="p1" fill="#E88D9E" stroke="#181717" stroke-width="0.8" />
-  <use href="#petal" class="p2" fill="#F3B3C0" stroke="#181717" stroke-width="0.8" transform="scale(0.85)" />
-  <use href="#petal" class="p3" fill="#E88D9E" stroke="#181717" stroke-width="0.8" transform="scale(1.1)" />
-  <use href="#petal" class="p4" fill="#FAD2DA" stroke="#181717" stroke-width="0.8" transform="scale(0.9)" />
-  <use href="#petal" class="p5" fill="#E88D9E" stroke="#181717" stroke-width="0.8" transform="scale(0.75)" />
-  <use href="#petal" class="p6" fill="#F3B3C0" stroke="#181717" stroke-width="0.8" />
-  <use href="#petal" class="p7" fill="#E88D9E" stroke="#181717" stroke-width="0.8" transform="scale(0.8)" />
-  <use href="#petal" class="p8" fill="#FAD2DA" stroke="#181717" stroke-width="0.8" transform="scale(1.05)" />
-  <use href="#petal" class="p9" fill="#E88D9E" stroke="#181717" stroke-width="0.8" transform="scale(0.95)" />
-  <use href="#petal" class="p10" fill="#F3B3C0" stroke="#181717" stroke-width="0.8" transform="scale(0.85)" />
+  <use href="#petal" class="p1" fill="#F4A755" stroke="#181717" stroke-width="0.8" />
+  <use href="#petal" class="p2" fill="#F4BD73" stroke="#181717" stroke-width="0.8" transform="scale(0.85)" />
+  <use href="#petal" class="p3" fill="#E69150" stroke="#181717" stroke-width="0.8" transform="scale(1.1)" />
+  <use href="#petal" class="p4" fill="#F4BD73" stroke="#181717" stroke-width="0.8" transform="scale(0.9)" />
+  <use href="#petal" class="p5" fill="#F4A755" stroke="#181717" stroke-width="0.8" transform="scale(0.75)" />
+  <use href="#petal" class="p6" fill="#E69150" stroke="#181717" stroke-width="0.8" />
+  <use href="#petal" class="p7" fill="#F4A755" stroke="#181717" stroke-width="0.8" transform="scale(0.8)" />
+  <use href="#petal" class="p8" fill="#F4BD73" stroke="#181717" stroke-width="0.8" transform="scale(1.05)" />
+  <use href="#petal" class="p9" fill="#E69150" stroke="#181717" stroke-width="0.8" transform="scale(0.95)" />
+  <use href="#petal" class="p10" fill="#F4BD73" stroke="#181717" stroke-width="0.8" transform="scale(0.85)" />
 </svg>
